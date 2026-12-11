@@ -15,8 +15,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "SessionUtil",
-            url: "https://github.com/session-foundation/libsession-util-spm/releases/download/1.9.6/libsession-util.xcframework.zip",
-            checksum: "4f776d04d6a2dc8b87ae1eee3d1b8d6aab784cb5273c9c4744ac1100c7bf7925"
+            url: "https://github.com/session-foundation/libsession-util-spm/releases/download/1.9.7/libsession-util.xcframework.zip",
+            checksum: "f122ab48b96948e76cd5abc299187bf8a35195ee975a5eb368441674d2d132cb"
         )
     ]
 )

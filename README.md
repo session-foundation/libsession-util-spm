@@ -7,5 +7,5 @@ This is a separate repo because Swift Package Manager does a full clone when ret
 
 ## Version
 
-* This Package: *1.9.6*
-* LibSession-Util: *v1.9.6*
+* This Package: *1.9.7*
+* LibSession-Util: *v1.9.7*
